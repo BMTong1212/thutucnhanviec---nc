@@ -1,0 +1,11 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/ho-so-tuyen-dung-w2-NC",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
